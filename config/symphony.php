@@ -55,7 +55,7 @@ return [
             ],
             'question' => 'Discuss and define your call objective considering the type of interaction, the HCP profile, and their belief on RINVOQ for PsA. The call objective should include which key HCP beliefs you must challenge and which elements of the Brand Narrative you may need to use.',
             'example' => 'For example: Explore why they believe in TNFi cycling vs JAKi; cover RINVOQ safety data',
-            'footnote' => 'IL, interleukin; PsA, psoriatic arthritis; axial spondyloarthritis; HCP, healthcare professional; JAKi, Janus kinase inhibitor; TNFi, tumor necrosis factor inhibitor.',
+            'footnote' => 'IL, interleukin; PsA, psoriatic arthritis; JAKi, Janus kinase inhibitor; TNFi, tumor necrosis factor inhibitor.',
         ],
         3 => [
             'persona' => 'Customizer: Prefers Tremfya (guselkumab IL-23i) and relegates JAKi usage to 4L therapy in PsA (2nd+ call)',
@@ -66,7 +66,7 @@ return [
             ],
             'question' => 'Discuss and define your call objective considering the type of interaction, the HCP profile, and their belief on RINVOQ for PsA. The call objective should include which key HCP beliefs you must challenge and which elements of the Brand Narrative you may need to use.',
             'example' => 'For example: Explore why they believe in TNFi cycling vs JAKi; cover RINVOQ safety data',
-            'footnote' => 'axial spondyloarthritis; HCP, healthcare professional; IL, interleukin; IL-23i, interleukin-23 inhibitor; JAKi, Janus kinase inhibitor; PsA, psoriatic arthritis; TNFi, tumor necrosis factor inhibitor.',
+            'footnote' => 'HCP, healthcare professional; IL, interleukin; IL-23i, interleukin-23 inhibitor; JAKi, Janus kinase inhibitor; PsA, psoriatic arthritis; TNFi, tumor necrosis factor inhibitor.',
         ],
     ],
 
